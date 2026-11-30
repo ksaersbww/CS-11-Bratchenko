@@ -1,0 +1,40 @@
+section.hold_still{
+    padding: 75px 0;
+}
+
+.container.hold_still{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hold_still_img{
+    width: 530px;
+    height: 530px;
+    object-fit: cover;
+}
+
+.hold_still_t{
+    font-family: 'Lora', serif;
+    font-size: 60px;
+    margin-bottom: 25px;
+}
+
+.hold_still_author{
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    font-weight:400;
+}
+
+.hold_still_text{
+    font-size: 21px;
+    line-height: 38px;
+    margin: 20px 0;
+    max-width: 535px;
+    color:rgba(0, 0, 0, 0.692)
+}
+
+.hold_still_info{
+    font-family: 'Lora', serif;
+    font-size: 25px;
+}

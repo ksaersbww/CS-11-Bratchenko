@@ -1,0 +1,68 @@
+.collection{
+    background-color: #f3fbfb;
+    padding: 40px 0 60px;
+}
+
+.collection_h{
+    font-family: 'Lora', serif;
+    font-size: 25px;
+    text-align: center;
+}
+
+.collection_t{
+    font-family: 'Lora', serif;
+    font-size: 64px;
+    text-align: center;
+    margin: 10px 0 30px;
+}
+
+.books_grid{
+    display: grid;
+    grid-template-columns: repeat(3, 300px);
+    gap: 30px 30px;
+    background-color: #ffffff;
+    padding: 40px 50px;
+}
+
+.book_card{
+    text-align: center;
+}
+
+.book_img{
+    width: 100%;
+    display: block;
+    margin-bottom: 25px;
+}
+
+.book_name{
+    font-family: 'Lora', serif;
+    font-size: 22px;
+}
+
+.book_price{
+    margin: 13px 0;
+    font-weight: bold;
+}
+
+.old_price{
+    color: #A8D8DC;
+    font-size: 14px;
+    text-decoration: line-through;
+    margin-right: 10px;
+}
+
+.new_price{
+    color: #2f5f7a;
+    font-size: 17px;
+}
+
+.button_add_to_cart{
+    border: none;
+    background-color: #A8D8DC;
+    padding: 16px 27px;
+    font-size: 13px;
+    text-transform: uppercase;
+    cursor: pointer;
+    color: #0000009d;
+    margin: 10px 0 40px
+}

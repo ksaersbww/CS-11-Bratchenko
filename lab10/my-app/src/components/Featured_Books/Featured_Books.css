@@ -1,0 +1,42 @@
+.featured{
+    padding: 45px 0;
+}
+
+.container.featured{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.featured_t{
+    font-family: 'Lora', serif;
+    font-size: 56px;
+    line-height: 59px;
+}
+
+.featured_text{
+    font-size: 18px;
+    line-height: 33px;
+    margin: 20px 0;
+    color: rgba(0, 0, 0, 0.698);
+}
+
+.featured_book_name{
+    font-family: 'Lora', serif;
+    font-size: 25px;
+    margin-bottom: 12px;
+    color: rgba(0, 0, 0, 0.698);
+}
+
+.featured_author{
+    font-family: 'Lora', serif;
+    font-size: 20px;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.featured_img{
+    width: 510px;
+    height: 510px;
+    object-fit: cover;
+}

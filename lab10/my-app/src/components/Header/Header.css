@@ -1,0 +1,32 @@
+.header{
+    background-color: #6C8D90;
+}
+
+.container.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+}
+
+.logo{
+    height: 32px;
+}
+
+.nav{
+    display: flex;
+    gap: 30px;
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    text-transform: uppercase;
+    color: #ffffff;
+}
+
+.menu{
+    color: #a8d8dc;
+}
+
+.cart_img{
+    width: 22px;
+    display: block;
+}
